@@ -1,0 +1,1 @@
+# This is a Simple Simon Says Game made with HTML, CSS and JS 
